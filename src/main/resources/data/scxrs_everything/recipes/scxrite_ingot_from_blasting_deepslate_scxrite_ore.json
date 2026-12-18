@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "scxrs_everything:deepslate_scxrite_ore"
+  },
+  "result": "scxrs_everything:scxrite_ingot",
+  "experience": 0.9,
+  "cookingtime": 100
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scxrs_everything:scxrite_ingot"
+    },
+    {
+      "item": "scxrs_everything:shockite_crystal"
+    },
+    {
+      "item": "minecraft:flint"
+    }
+  ],
+  "result": {
+    "item": "scxrs_everything:scxr_spark",
+    "count": 1
+  }
+}

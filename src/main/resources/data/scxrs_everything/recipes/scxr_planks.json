@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "scxrs_everything:scxr_log"
+    }
+  ],
+  "result": {
+    "item": "scxrs_everything:scxr_planks",
+    "count": 4
+  }
+}

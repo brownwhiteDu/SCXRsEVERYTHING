@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "scxrs_everything:scxrite_block",
+    "scxrs_everything:shockite_block",
+    "scxrs_everything:scxrity_block"
+  ]
+}

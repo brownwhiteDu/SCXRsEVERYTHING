@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scxrs_everything:scxrity_block"
+    }
+  ],
+  "result": {
+    "item": "scxrs_everything:scxrity_gem",
+    "count": 9
+  }
+}

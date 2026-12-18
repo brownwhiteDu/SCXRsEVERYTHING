@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BGB",
+    "BSB",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "item": "scxrs_everything:scxrite_block"
+    },
+    "G": {
+      "item": "scxrs_everything:scxrity_gem"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "scxrs_everything:voltcrusher_hammer",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "III",
+    "I I"
+  ],
+  "key": {
+    "I": {
+      "item": "scxrs_everything:scxrite_ingot"
+    }
+  },
+  "result": {
+    "item": "scxrs_everything:scxrite_helmet",
+    "count": 1
+  }
+}

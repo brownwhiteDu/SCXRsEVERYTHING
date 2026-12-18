@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scxrs_everything:shockite_block"
+    }
+  ],
+  "result": {
+    "item": "scxrs_everything:shockite_crystal",
+    "count": 9
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "scxrs_everything:block/neon_grass_block_top",
+    "side": "scxrs_everything:block/neon_grass_block_side",
+    "bottom": "scxrs_everything:block/scxr_dirt"
+  }
+}

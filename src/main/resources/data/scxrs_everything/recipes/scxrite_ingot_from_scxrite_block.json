@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scxrs_everything:scxrite_block"
+    }
+  ],
+  "result": {
+    "item": "scxrs_everything:scxrite_ingot",
+    "count": 9
+  }
+}

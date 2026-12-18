@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "scxrs_everything:block/scxr_portal_ew"
+    },
+    "axis=z": {
+      "model": "scxrs_everything:block/scxr_portal_ns"
+    }
+  }
+}

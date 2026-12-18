@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "scxrs_everything:item/scxrite_hoe"
+  }
+}
