@@ -1,0 +1,15 @@
+{
+  "pipe_slop": {
+    "subtitle": "subtitles.scxrs_everything.pipe_slop",
+    "sounds": [
+      "scxrs_everything:pipe_slop"
+    ]
+  },
+  "pain_scream": {
+    "subtitle": "subtitles.scxrs_everything.pain_scream",
+    "sounds": [
+      "scxrs_everything:pain_scream",
+      "scxrs_everything:pain_scream_b"
+    ]
+  }
+}
