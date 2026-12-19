@@ -1,5 +1,6 @@
 package com.scxr.everything;
 
+import com.scxr.everything.pipeslop.PipeSlopNetwork;
 import com.scxr.everything.registry.ModBlocks;
 import com.scxr.everything.registry.ModCreativeTabs;
 import com.scxr.everything.registry.ModItems;
@@ -16,5 +17,6 @@ public class ScxrsEverything {
         ModBlocks.BLOCKS.register(bus);
         ModItems.ITEMS.register(bus);
         ModCreativeTabs.TABS.register(bus);
+        PipeSlopNetwork.register();
     }
 }
