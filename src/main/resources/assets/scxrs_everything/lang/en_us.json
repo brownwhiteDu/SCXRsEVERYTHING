@@ -45,5 +45,8 @@
   "tooltip.scxrs_everything.shock_collar.3": "Grants a static Speed boost while worn",
   "tooltip.scxrs_everything.scxr_spark": "Use inside a Scxrite Frame to open the Scxr Portal",
   "message.scxrs_everything.portal_charging": "Charging... %s%%",
+  "toast.scxrs_everything.pipe_slop": "Pipe slop",
+  "subtitles.scxrs_everything.pipe_slop": "Pipe slop",
+  "subtitles.scxrs_everything.pain_scream": "Screaming in pain",
   "advancements.scxrs_everything.root.title": "SCXRs Everything"
 }
