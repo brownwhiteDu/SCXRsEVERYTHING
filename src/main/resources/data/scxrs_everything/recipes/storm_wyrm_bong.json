@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "SSS",
+  "SBS",
+  "SSS"
+ ],
+ "key": {
+  "S": {
+   "item": "scxrs_everything:shockite_crystal"
+  },
+  "B": {
+   "item": "scxrs_everything:void_bubbler"
+  }
+ },
+ "result": {
+  "item": "scxrs_everything:storm_wyrm_bong",
+  "count": 1
+ }
+}

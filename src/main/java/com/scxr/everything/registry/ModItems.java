@@ -56,6 +56,12 @@ public class ModItems {
 
     public static final RegistryObject<Item> VOID_BUBBLER = ITEMS.register("void_bubbler", () -> new VoidBubblerItem(new Item.Properties().stacksTo(1).rarity(Rarity.RARE)));
 
+    public static final RegistryObject<Item> VOID_JOINT = ITEMS.register("void_joint", () -> new VoidJointItem(new Item.Properties().durability(VoidJointItem.PUFFS).setNoRepair().rarity(Rarity.UNCOMMON)));
+
+    public static final RegistryObject<Item> STORM_WYRM_BONG = ITEMS.register("storm_wyrm_bong", () -> new StormWyrmBongItem(new Item.Properties().stacksTo(1).rarity(Rarity.EPIC).fireResistant()));
+
+    public static final RegistryObject<Item> GAS_MASK_BONG = ITEMS.register("gas_mask_bong", () -> new GasMaskBongItem(new Item.Properties().stacksTo(1).rarity(Rarity.RARE)));
+
     public static final RegistryObject<Item> BLOOD_BUBBLER = ITEMS.register("blood_bubbler", () -> new BloodBubblerItem(new Item.Properties().stacksTo(1).rarity(Rarity.EPIC).fireResistant()));
 
     // ---- spawn eggs ----

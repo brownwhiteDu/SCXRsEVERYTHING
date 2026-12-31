@@ -23,7 +23,12 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void setup(net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent event) {
         event.enqueueWork(BubblerClient::registerProperty);
+        event.enqueueWork(JointClient::registerProperties);
+        event.enqueueWork(GasMaskClient::registerProperty);
     }
+
+    @SubscribeEvent
+    public static void keys(net.minecraftforge.client.event.RegisterKeyMappingsEvent event) { event.register(GasMaskClient.PUFF); }
 
     @SubscribeEvent
     public static void reload(net.minecraftforge.client.event.RegisterClientReloadListenersEvent event) {

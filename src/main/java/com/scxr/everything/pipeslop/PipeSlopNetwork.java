@@ -8,7 +8,7 @@ import net.minecraftforge.network.PacketDistributor;
 import net.minecraftforge.network.simple.SimpleChannel;
 
 public final class PipeSlopNetwork {
-    private static final String PROTOCOL_VERSION = "2";
+    private static final String PROTOCOL_VERSION = "3";
     private static SimpleChannel channel;
 
     private PipeSlopNetwork() {
@@ -32,6 +32,16 @@ public final class PipeSlopNetwork {
                 .decoder(ItemActivationPacket::decode)
                 .consumerMainThread(ItemActivationPacket::handle)
                 .add();
+        channel.messageBuilder(MaskPuffPacket.class, 2)
+                .encoder(MaskPuffPacket::encode)
+                .decoder(MaskPuffPacket::decode)
+                .consumerMainThread(MaskPuffPacket::handle)
+                .add();
+    }
+
+    /** Client only: tells the server that the puff key went down or up. */
+    public static void sendPuffing(boolean puffing) {
+        if (channel != null) channel.sendToServer(new MaskPuffPacket(puffing));
     }
 
     public static void showActivation(ServerPlayer player, net.minecraft.world.item.ItemStack stack) {

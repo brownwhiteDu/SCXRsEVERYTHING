@@ -25,6 +25,7 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> BUBBLER_LIGHT = register("bubbler_light");
     public static final RegistryObject<SoundEvent> BUBBLER_DRAW = register("bubbler_draw");
     public static final RegistryObject<SoundEvent> BUBBLER_EXHALE = register("bubbler_exhale");
+    public static final RegistryObject<SoundEvent> JOINT_DRAW = register("joint_draw");
 
     private static RegistryObject<SoundEvent> register(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(ScxrsEverything.MODID, name)));

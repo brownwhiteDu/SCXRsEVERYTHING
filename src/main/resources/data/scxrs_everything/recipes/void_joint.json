@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:paper"
+  },
+  {
+   "item": "minecraft:paper"
+  },
+  {
+   "item": "scxrs_everything:shockite_crystal"
+  }
+ ],
+ "result": {
+  "item": "scxrs_everything:void_joint",
+  "count": 1
+ }
+}

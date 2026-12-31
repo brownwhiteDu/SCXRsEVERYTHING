@@ -64,5 +64,14 @@
     "sounds": [
       "scxrs_everything:bubbler_exhale"
     ]
+  },
+  "joint_draw": {
+    "subtitle": "subtitles.scxrs_everything.joint_draw",
+    "sounds": [
+      "scxrs_everything:joint_draw_1",
+      "scxrs_everything:joint_draw_2",
+      "scxrs_everything:joint_draw_3",
+      "scxrs_everything:joint_draw_4"
+    ]
   }
 }
